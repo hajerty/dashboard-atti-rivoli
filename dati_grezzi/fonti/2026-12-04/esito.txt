@@ -2,5 +2,6 @@ albo: 226 righe (atti dal 2026-12-04, archivio dal 2026-11-01, ordinanze dal 202
 ordinanze: 9 testi
 avvisi: 8 dal 2026-12-03
 tlr_edison: 56 PDF
+coordinate: 106 vie (Nominatim 6, ambigua 1, già nei dati 96, non trovata 3; 12 richieste a Nominatim)
 eventi: 7
-stampa: 784 titoli dal 2026-11-21; feed pieni da dividere: ['Rivoli after:2026-11-27 before:2026-12-05', 'Rivoli site:lagendanews.com after:2026-11-30 before:2026-12-03', 'Rivoli site:lagendanews.com after:2026-12-02 before:2026-12-05', 'Rivoli site:torinoggi.it after:2026-12-02 before:2026-12-05']
+stampa: 839 titoli dal 2026-11-21; 4 ricerche divise perché piene; feed ancora pieni su un solo giorno: ['Rivoli site:torinoggi.it after:2026-12-02 before:2026-12-04']
