@@ -1,0 +1,7 @@
+albo: 419 righe (atti dal 2026-12-04, archivio dal 2026-11-01, ordinanze dal 2026-11-28)
+ordinanze: 18 testi
+avvisi: 26 dal 2026-12-03
+tlr_edison: 57 PDF
+coordinate: 138 vie (Nominatim 10, ambigua 1, già nei dati 118, non trovata 9; 16 richieste a Nominatim)
+eventi: 5
+stampa: 1173 titoli dal 2026-11-21; 3 ricerche divise perché piene; feed ancora pieni su un solo giorno: ['Rivoli site:torinoggi.it after:2026-12-09 before:2026-12-11']
